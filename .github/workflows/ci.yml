@@ -1,6 +1,6 @@
 on:
   push:
-    branches: [main] # Deploy only from main (or use [push] to deploy on every push)
+    branches: [master] # Deploy only from main (or use [push] to deploy on every push)
 
 jobs:
   build:
